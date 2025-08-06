@@ -1,0 +1,33 @@
+package com.ronak;
+
+class student {
+	private String name;
+	private int age;
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public int getAge() {
+		return age;
+	}
+	public void setAge(int age) {
+		this.age = age;
+	}
+	
+}
+
+public class SImpleEncapsulation {
+
+	public static void main(String[] args) {
+		
+		student s = new student();
+		s.setName("Ronak");
+		s.setAge(19);
+		System.out.println(s.getName());
+		System.out.println(s.getAge());
+
+	}
+
+}
